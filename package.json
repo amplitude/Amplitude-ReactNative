@@ -50,7 +50,7 @@
     "@semantic-release/exec": "^7.1.0",
     "@semantic-release/git": "^10.0.1",
     "@semantic-release/github": "^11.0.6",
-    "@semantic-release/npm": "^12.0.2",
+    "@semantic-release/npm": "^13.2.0",
     "@semantic-release/release-notes-generator": "^14.1.1",
     "@types/jest": "^29.5.14",
     "@types/react": "~18.0.28",
@@ -66,7 +66,7 @@
     "react": "18.2.0",
     "react-native": "0.71.19",
     "react-native-builder-bob": "^0.20.4",
-    "semantic-release": "^24.2.9",
+    "semantic-release": "^25.0.9",
     "typescript": "^4.9.5"
   },
   "resolutions": {
