@@ -1,0 +1,10 @@
+{
+  "name": "tar",
+  "version": "8.1.8-amplitude.1",
+  "private": true,
+  "main": "index.js",
+  "dependencies": {
+    "tar-v8": "npm:tar@8.1.8"
+  },
+  "description": "Private Node stream compatibility build of tar 8.1.8"
+}
