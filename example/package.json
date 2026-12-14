@@ -22,6 +22,8 @@
     "metro-react-native-babel-preset": "^0.73.9"
   },
   "resolutions": {
-    "fast-xml-parser": "5.12.1"
+    "**/metro/image-size": "file:../scripts/image-size-compat",
+    "fast-xml-parser": "5.12.1",
+    "glob": "file:../scripts/glob-compat"
   }
 }

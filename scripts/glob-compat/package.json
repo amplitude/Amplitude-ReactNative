@@ -1,0 +1,10 @@
+{
+  "name": "glob",
+  "version": "14.0.9-amplitude.1",
+  "description": "Private CommonJS compatibility build of glob 14.0.9",
+  "private": true,
+  "main": "index.cjs",
+  "dependencies": {
+    "glob-modern": "npm:glob@14.0.9"
+  }
+}
